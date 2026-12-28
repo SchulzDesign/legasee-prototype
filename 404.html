@@ -1,7 +1,16 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <base href="/legasee-prototype/">
+  <script>
+    (function () {
+      var previous = location.pathname.indexOf('/legasee-prototype/previous-v7') === 0;
+      document.write(
+        '<base href="' +
+          (previous ? '/legasee-prototype/previous-v7/' : '/legasee-prototype/') +
+          '">'
+      );
+    })();
+  </script>
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
